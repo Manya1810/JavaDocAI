@@ -1,0 +1,14 @@
+venv/
+*.db
+*.bin
+*.json
+
+lora_model/
+qlora_model/
+tinyllama_lora/
+tinyllama_qlora/
+codebert_lora/
+codebert_qlora/
+
+__pycache__/
+.ipynb_checkpoints/
